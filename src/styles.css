@@ -1,0 +1,93 @@
+h1 {
+  text-align: center;
+}
+
+button {
+  align-items: center;
+  display: flex;
+  margin: auto;
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background-color: #007bff;
+  color: white;
+  font-size: 16px;
+}
+
+* {
+  box-sizing: border-box;
+}
+body,
+.app {
+  margin: 0;
+  font: 16px/1.6 ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto,
+    Helvetica, Arial;
+  transition: background 0.3s, color 0.3s;
+}
+
+/* Dark Mode */
+.app.dark {
+  background: #0b0c10;
+  color: #e7eaf0;
+}
+.app.dark .site-header,
+.app.dark .site-footer {
+  border-color: #252837;
+}
+
+/* Light Mode */
+.app.light {
+  background: #fdfdfd;
+  color: #1a1a1a;
+}
+.app.light .site-header,
+.app.light .site-footer {
+  border-color: #ddd;
+}
+
+/* Layout */
+.wrap {
+  max-width: 800px;
+  margin: auto;
+  padding: 24px;
+}
+.site-header {
+  border-bottom: 1px solid;
+  padding: 16px 0;
+}
+.site-footer {
+  border-top: 1px solid;
+  margin-top: 24px;
+  padding: 16px 0;
+  text-align: center;
+}
+.id-block {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.fotoku {
+  width: 72px;
+  height: 72px;
+  border-radius: 20px;
+  object-fit: cover;
+  border: 2px solid currentColor;
+}
+
+/* Button toggle */
+.theme-toggle {
+  position: fixed;
+  top: 16px;
+  right: 16px;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #444;
+  color: white;
+}
+.app.light .theme-toggle {
+  background: #ddd;
+  color: #222;
+}
